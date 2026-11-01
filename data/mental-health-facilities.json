@@ -1,5 +1,135 @@
 [
   {
+    "facility_name": "Amity Medical Group Inc - Harris Blvd",
+    "street1": "6010 East W.T Harris Blvd",
+    "city": "Charlotte",
+    "phone": "704-208-4134",
+    "website": "https://www.amitymed.org",
+    "latitude": 35.23488705,
+    "longitude": -80.73396843,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Amity Medical Group Inc - Randolph Rd",
+    "street1": "2300 Randolph Rd, Suite A",
+    "city": "Charlotte",
+    "phone": "704-372-9393",
+    "website": "https://www.amitymed.org",
+    "latitude": 35.20548921,
+    "longitude": -80.81987523,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Atrium Health Addiction Services Charlotte",
+    "street1": "447 Billingsley Road Cottage A",
+    "city": "Charlotte",
+    "phone": "704-344-3290",
+    "website": "https://atriuMental Healthealth.org/locations/detail/atrium-health-addiction-services-charlotte",
+    "latitude": 35.1922904,
+    "longitude": -80.8050549,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "Carolina Outreach Charlotte",
+    "street1": "301 McCullough Drive, Suite 520",
+    "city": "Charlotte",
+    "phone": "704-332-8787",
+    "website": "https://www.carolinaoutreach.com",
+    "latitude": 35.301393,
+    "longitude": -80.7573702,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Dreams and Visions - DBA New Vision Home II",
+    "street1": "3430 Dalecrest Drive",
+    "city": "Charlotte",
+    "phone": "704-281-7261",
+    "website": "https://plainrecovery.com/facility/dreams-and-visions-dba-new-vision-home-ii-charlotte-nc",
+    "latitude": 35.2836683,
+    "longitude": -80.822046,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "South Charlotte VA Healthcare Center Outpatient Clinic",
+    "street1": "3506 West Tyvola Road",
+    "city": "Charlotte",
+    "phone": "704-329-1300",
+    "website": "https://www.va.gov/salisbury-health-care/locations/south-charlotte-va-clinic/",
+    "latitude": 35.1966825,
+    "longitude": -80.913719,
+    "types": "Substance Use, Mental Health"
+  },
+  {
+    "facility_name": "Kintegra at Mill Creek Middle School",
+    "street1": "1041 Shiloh Rd",
+    "city": "Claremont",
+    "phone": "828-241-1494",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.65060234,
+    "longitude": -81.08884011,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra Health",
+    "street1": "200 E 2nd Ave",
+    "city": "Gastonia",
+    "phone": "704-874-1902",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.26119856,
+    "longitude": -81.17952208,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra Health",
+    "street1": "336 Burtonwood Dr",
+    "city": "Gastonia",
+    "phone": "704-874-1900",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.25743685,
+    "longitude": -81.15436477,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at East Gaston High",
+    "street1": "1744 Lane Rd",
+    "city": "Mount Holly",
+    "phone": "704-836-9613",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.31577188,
+    "longitude": -81.07554406,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at North Belmont Elementary",
+    "street1": "210 School St",
+    "city": "Belmont",
+    "phone": "704-836-9135",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.27272343,
+    "longitude": -81.05020565,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Piedmont Middle School",
+    "street1": "2970 S New Hope Rd",
+    "city": "Gastonia",
+    "phone": "704-349-4640",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.23650288,
+    "longitude": -81.11500958,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Iredell Pediatrics",
+    "street1": "728 Hartness Rd",
+    "city": "Statesville",
+    "phone": "704-380-6420",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.79851548,
+    "longitude": -80.88097939,
+    "types": "Health Care Centers"
+  },
+  {
     "facility_name": "C.W. Williams Community Health Center, Inc.",
     "street1": "5800 Old Pineville Rd",
     "city": "Charlotte",
@@ -220,264 +350,334 @@
     "types": "Healthcare Center"
   },
   {
-    "facility_name": "Amity Medical Group Inc - Harris Blvd",
-    "street1": "6010 East W.T Harris Blvd",
+    "facility_name": "Alexander Youth Network PRTF",
+    "street1": "6220 Thermal Road",
     "city": "Charlotte",
-    "phone": "704-208-4134",
-    "website": "https://www.amitymed.org",
-    "latitude": 35.23488705,
-    "longitude": -80.73396843,
+    "phone": "704-366-8712",
+    "website": "https://www.alexanderyouthnetwork.org",
+    "latitude": 35.1581914,
+    "longitude": -80.7575986,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Charlotte Community Health Clinic - Express Care",
+    "street1": "3622 Central Ave",
+    "city": "Charlotte",
+    "phone": "704-316-6561",
+    "website": "https://charlottecommunityhealth.org/en/",
+    "latitude": 35.21556208,
+    "longitude": -80.78347246,
     "types": "Health Care Centers"
   },
   {
-    "facility_name": "Amity Medical Group Inc - Randolph Rd",
-    "street1": "2300 Randolph Rd, Suite A",
+    "facility_name": "NC Treatment Center LLC - Queen City",
+    "street1": "4949 Albemarle Road",
     "city": "Charlotte",
-    "phone": "704-372-9393",
-    "website": "https://www.amitymed.org",
-    "latitude": 35.20548921,
-    "longitude": -80.81987523,
+    "phone": "704-532-4262",
+    "website": "https://www.nctreatmentcenters.com",
+    "latitude": 35.2012816,
+    "longitude": -80.7631398,
+    "types": "Opioid Treatment Programs, Substance Use"
+  },
+  {
+    "facility_name": "Kintegra at Balls Creek Elementary",
+    "street1": "2620 Balls Creek Rd",
+    "city": "Newton",
+    "phone": "828-464-4766",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.63012007,
+    "longitude": -81.12808594,
     "types": "Health Care Centers"
   },
   {
-    "facility_name": "Atrium Health Addiction Services Charlotte",
-    "street1": "447 Billingsley Road Cottage A",
-    "city": "Charlotte",
-    "phone": "704-344-3290",
-    "website": "https://atriuMental Healthealth.org/locations/detail/atrium-health-addiction-services-charlotte",
-    "latitude": 35.1922904,
-    "longitude": -80.8050549,
+    "facility_name": "Kintegra at South Newton",
+    "street1": "306 W I St",
+    "city": "Newton",
+    "phone": "828-464-4061",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.65519504,
+    "longitude": -81.22869661,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Community Public Charter School",
+    "street1": "185 Mariposa Rd",
+    "city": "Stanley",
+    "phone": "704-931-4418",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.37309081,
+    "longitude": -81.09463091,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Forestview High School",
+    "street1": "5545 Union Rd",
+    "city": "Gastonia",
+    "phone": "704-861-2625",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.18346194,
+    "longitude": -81.13563058,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Hunter Huss High School",
+    "street1": "1518 Edgefield Ave",
+    "city": "Gastonia",
+    "phone": "704-866-6610",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.24031287,
+    "longitude": -81.20653016,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Piedmont Elementary",
+    "street1": "119 E 2nd Ave",
+    "city": "Gastonia",
+    "phone": "704-853-2428",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.26024835,
+    "longitude": -81.18055657,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Stuart Cramer High",
+    "street1": "101 Lakewood Rd",
+    "city": "Belmont",
+    "phone": "704-866-5700",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.24544151,
+    "longitude": -81.05906818,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Woodhill Elementary",
+    "street1": "1027 Woodhill Dr",
+    "city": "Gastonia",
+    "phone": "704-866-6295",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.27863431,
+    "longitude": -81.18040687,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Carolina Specialty Care PA",
+    "street1": "293 Old Mocksville Road",
+    "city": "Statesville",
+    "phone": "704-872-8711",
+    "website": "https://www.carolinaspecialtycare.com",
+    "latitude": 35.8228361,
+    "longitude": -80.8319833,
     "types": "Substance Use"
   },
   {
-    "facility_name": "Carolina Outreach Charlotte",
-    "street1": "301 McCullough Drive, Suite 520",
-    "city": "Charlotte",
-    "phone": "704-332-8787",
-    "website": "https://www.carolinaoutreach.com",
-    "latitude": 35.301393,
-    "longitude": -80.7573702,
-    "types": "Mental Health"
+    "facility_name": "Kintegra at Iredell County",
+    "street1": "318 Turnersburg Hwy",
+    "city": "Statesville",
+    "phone": "704-874-9005",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.82004951,
+    "longitude": -80.87546569,
+    "types": "Health Care Centers"
   },
   {
-    "facility_name": "Dreams and Visions - DBA New Vision Home II",
-    "street1": "3430 Dalecrest Drive",
-    "city": "Charlotte",
-    "phone": "704-281-7261",
-    "website": "https://plainrecovery.com/facility/dreams-and-visions-dba-new-vision-home-ii-charlotte-nc",
-    "latitude": 35.2836683,
-    "longitude": -80.822046,
-    "types": "Mental Health"
+    "facility_name": "Kintegra at Mitchell",
+    "street1": "500 W Broad St",
+    "city": "Statesville",
+    "phone": "704-878-3200",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.78296189,
+    "longitude": -80.89413051,
+    "types": "Health Care Centers"
   },
   {
-    "facility_name": "South Charlotte VA Healthcare Center Outpatient Clinic",
-    "street1": "3506 West Tyvola Road",
+    "facility_name": "Kintegra at Lincolnton High School",
+    "street1": "803 N Aspen St",
+    "city": "Lincolnton",
+    "phone": "704-736-4234",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.4791731,
+    "longitude": -81.26063476,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "CRCHC Homeless Clinic at",
+    "street1": "226 N Long St",
+    "city": "Salisbury",
+    "phone": "704-637-6838",
+    "website": "https://www.crchc.org",
+    "latitude": 35.66629582,
+    "longitude": -80.46467063,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Anuvia Prevention and Recovery Center - Main Campus",
+    "street1": "100 Billingsley Road",
     "city": "Charlotte",
-    "phone": "704-329-1300",
-    "website": "https://www.va.gov/salisbury-health-care/locations/south-charlotte-va-clinic/",
-    "latitude": 35.1966825,
-    "longitude": -80.913719,
+    "phone": "704-376-7447",
+    "website": "https://www.anuvia.org",
+    "latitude": 35.1902095,
+    "longitude": -80.8098636,
     "types": "Mental Health, Substance Use"
   },
   {
-    "facility_name": "Kintegra at Mill Creek Middle School",
-    "street1": "1041 Shiloh Rd",
-    "city": "Claremont",
-    "phone": "828-241-1494",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.65060234,
-    "longitude": -81.08884011,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra Health",
-    "street1": "200 E 2nd Ave",
-    "city": "Gastonia",
-    "phone": "704-874-1902",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.26119856,
-    "longitude": -81.17952208,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra Health",
-    "street1": "336 Burtonwood Dr",
-    "city": "Gastonia",
-    "phone": "704-874-1900",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.25743685,
-    "longitude": -81.15436477,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at East Gaston High",
-    "street1": "1744 Lane Rd",
-    "city": "Mount Holly",
-    "phone": "704-836-9613",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.31577188,
-    "longitude": -81.07554406,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at North Belmont Elementary",
-    "street1": "210 School St",
-    "city": "Belmont",
-    "phone": "704-836-9135",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.27272343,
-    "longitude": -81.05020565,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Piedmont Middle School",
-    "street1": "2970 S New Hope Rd",
-    "city": "Gastonia",
-    "phone": "704-349-4640",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.23650288,
-    "longitude": -81.11500958,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Iredell Pediatrics",
-    "street1": "728 Hartness Rd",
-    "city": "Statesville",
-    "phone": "704-380-6420",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.79851548,
-    "longitude": -80.88097939,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Atrium Health Mercy Detox",
-    "street1": "2001 Vail Avenue",
-    "city": "Charlotte",
-    "phone": "704-304-5000",
-    "website": "https://atriumhealth.org/locations/detail/atrium-health-mercy",
-    "latitude": 35.2100301,
-    "longitude": -80.8217625,
-    "types": "Substance Use"
-  },
-  {
-    "facility_name": "Day by Day Family Services",
-    "street1": "6608 East WT Harris Boulevard",
-    "city": "Charlotte",
-    "phone": "704-405-4265",
-    "website": "https://www.daybydayfamilyservices.com",
-    "latitude": 35.2295583,
-    "longitude": -80.728696,
+    "facility_name": "Atrium Health Mindy Ellen Levine Behavioral Health Center",
+    "street1": "16740 Davidson Concord Road",
+    "city": "Davidson",
+    "phone": "704-801-9400",
+    "website": "https://atriuMental Healthealth.org",
+    "latitude": 35.4493568,
+    "longitude": -80.7851299,
     "types": "Mental Health"
   },
   {
-    "facility_name": "Harmony Recovery Center",
-    "street1": "11403 North Tryon Street",
-    "city": "Charlotte",
-    "phone": "704-970-4106",
-    "website": "https://harmonyrecoverync.com",
-    "latitude": 35.3355303,
-    "longitude": -80.7164397,
+    "facility_name": "Blanchard Institute",
+    "street1": "19902 North Cove Road",
+    "city": "Huntersville",
+    "phone": "704-584-4111",
+    "website": "https://theblanchardinstitute.com",
+    "latitude": 35.479538,
+    "longitude": -80.892937,
     "types": "Substance Use, Mental Health"
   },
   {
-    "facility_name": "Kintegra at Turning Point Academy",
-    "street1": "8701 Moores Chapel Rd",
+    "facility_name": "Kintegra at Turning Point Middle",
+    "street1": "2300 W Substance Usegar Creek Rd",
     "city": "Charlotte",
     "phone": "980-343-5681",
     "website": "https://www.kintegra.org",
-    "latitude": 35.27390159,
-    "longitude": -80.95057064,
+    "latitude": 35.2950112,
+    "longitude": -80.79657346,
     "types": "Health Care Centers"
   },
   {
-    "facility_name": "CMC Northeast Partial Hospitalization Program",
-    "street1": "675 Memorial Boulevard",
+    "facility_name": "McLeod Centers for Wellbeing Charlotte",
+    "street1": "500 Archdale Drive",
+    "city": "Charlotte",
+    "phone": "704-332-9001",
+    "website": "https://www.mcleodcenters.org",
+    "latitude": 35.1508862,
+    "longitude": -80.892194,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "Daymark Recovery Services",
+    "street1": "284 Executive Park Drive Suite 160",
     "city": "Concord",
-    "phone": "704-403-1831",
-    "website": "https://atriuMental Healthealth.org",
-    "latitude": 35.4380102,
-    "longitude": -80.6024255,
-    "types": "Mental Health"
+    "phone": "704-939-1100 x1272",
+    "website": "https://www.daymarkrecovery.org",
+    "latitude": 35.4525795,
+    "longitude": -80.598832,
+    "types": "Substance Use, Mental Health"
   },
   {
-    "facility_name": "Kintegra at Maiden",
-    "street1": "201 N Main Ave",
-    "city": "Maiden",
-    "phone": "828-428-8769",
+    "facility_name": "Kintegra at Claremont",
+    "street1": "3384 E Main St",
+    "city": "Claremont",
+    "phone": "828-459-7921",
     "website": "https://www.kintegra.org",
-    "latitude": 35.57839086,
-    "longitude": -81.21083041,
+    "latitude": 35.71657311,
+    "longitude": -81.14293373,
     "types": "Health Care Centers"
   },
   {
-    "facility_name": "Kintegra at Maiden Middle School",
-    "street1": "518 N C Ave",
-    "city": "Maiden",
-    "phone": "828-438-2326",
+    "facility_name": "Beaty Recovery Services",
+    "street1": "436 East Long Avenue, Suite 2",
+    "city": "Gastonia",
+    "phone": "704-864-3900",
+    "website": "https://beatyrecovery.com",
+    "latitude": 35.264985,
+    "longitude": -81.174848,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "Flynn Fellowship Home of Gastonia Inc",
+    "street1": "311 South Marietta Street",
+    "city": "Gastonia",
+    "phone": "704-865-9395",
+    "website": "https://www.flynnhome.info/",
+    "latitude": 35.2597536,
+    "longitude": -81.1821293,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "Kintegra at Belmont Central Elementary",
+    "street1": "310 Eagle Rd",
+    "city": "Belmont",
+    "phone": "704-836-9137",
     "website": "https://www.kintegra.org",
-    "latitude": 35.58099998,
-    "longitude": -81.21778521,
+    "latitude": 35.24114033,
+    "longitude": -81.05069264,
     "types": "Health Care Centers"
   },
   {
-    "facility_name": "CaroMont Psychiatric Associates",
-    "street1": "1337 East Garrison Boulevard",
+    "facility_name": "Kintegra at Gardner Park Elementary",
+    "street1": "738 Armstrong Park Rd",
     "city": "Gastonia",
-    "phone": "704-865-3848",
-    "website": "https://caromonthealth.org/locations/caromont-regional-medical-center/",
-    "latitude": 35.25235178,
-    "longitude": -81.16150008,
-    "types": "Mental Health"
+    "phone": "704-866-6082",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.25070999,
+    "longitude": -81.13279003,
+    "types": "Health Care Centers"
   },
   {
-    "facility_name": "Senior TLC - Gastonia",
-    "street1": "1875 Remount Rd",
+    "facility_name": "Kintegra at Piedmont Community Charter School   High School Campus",
+    "street1": "2596 Robinwood Rd",
     "city": "Gastonia",
-    "phone": "704-741-4360",
-    "website": "https://www.seniortlc.org/gastonia",
-    "latitude": 35.26876813,
-    "longitude": -81.14423753,
+    "phone": "704-271-2411",
+    "website": "https://www.kintegra.org/locations/kintegra-at-piedmont-community-charter-high-school/",
+    "latitude": 35.22828375,
+    "longitude": -81.15345117,
     "types": "Health Care Centers (HRSA)"
   },
   {
-    "facility_name": "Southern Family Medicine Inc Main",
-    "street1": "400 East Statesville Avenue",
-    "city": "Mooresville",
-    "phone": "704-360-8486",
-    "website": "https://www.southernfamilymedicine.org",
-    "latitude": 35.5804698,
-    "longitude": -80.8038108,
-    "types": "Substance Use"
+    "facility_name": "Daymark Recovery Services",
+    "street1": "913 Carolina Avenue North",
+    "city": "Statesville",
+    "phone": "704-873-1114",
+    "website": "https://www.daymarkrecovery.org",
+    "latitude": 35.8059406,
+    "longitude": -80.8779952,
+    "types": "Substance Use, Mental Health"
   },
   {
-    "facility_name": "Kintegra at St James Elementary",
-    "street1": "1774 Saint James Church Rd",
-    "city": "Denver",
-    "phone": "704-736-1958",
+    "facility_name": "Daymark Recovery Services",
+    "street1": "524 Signal Hill Drive Extension",
+    "city": "Statesville",
+    "phone": "704-871-1045",
+    "website": "https://www.daymarkrecovery.org",
+    "latitude": 35.8030977,
+    "longitude": -80.8507093,
+    "types": "Substance Use, Mental Health"
+  },
+  {
+    "facility_name": "Kintegra Family Medicine - Lincolnton",
+    "street1": "212 Gamble Dr",
+    "city": "Lincolnton",
+    "phone": "704-735-7145",
     "website": "https://www.kintegra.org",
-    "latitude": 35.48534268,
-    "longitude": -81.01632047,
+    "latitude": 35.4697101,
+    "longitude": -81.23571863,
     "types": "Health Care Centers"
   },
   {
-    "facility_name": "Troyer Medical",
-    "street1": "107 South Central Avenue",
-    "city": "Landis",
-    "phone": "704-855-2101",
-    "website": "https://www.troyermed.com/",
-    "latitude": 35.5461601,
-    "longitude": -80.6095554,
-    "types": "Substance Use"
+    "facility_name": "Kintegra at Battleground Elementary",
+    "street1": "301 Jeb Seagle Dr",
+    "city": "Lincolnton",
+    "phone": "704-736-1626",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.47887407,
+    "longitude": -81.26411174,
+    "types": "Health Care Centers"
   },
   {
-    "facility_name": "York County Treatment Center Metro Treatment of South Carolina LP",
-    "street1": "377 Rubin Center Drive",
-    "city": "Fort Mill",
-    "phone": "803-547-7238",
-    "website": "https://www.drug-rehabs.org/rehab-center/York-County-Treatment-Center_Fort-Mill_SC.htm",
-    "latitude": 35.0949509,
-    "longitude": -80.9414226,
-    "types": "Substance Use"
+    "facility_name": "Kintegra at Pumpkin Center Intermediate",
+    "street1": "3980 King Wilkinson Rd",
+    "city": "Lincolnton",
+    "phone": "704-736-1504",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.51693919,
+    "longitude": -81.13511081,
+    "types": "Health Care Centers"
   },
   {
     "facility_name": "Hope Haven Inc",
@@ -600,146 +800,6 @@
     "types": "Substance Use"
   },
   {
-    "facility_name": "Charlotte Community Health Clinic",
-    "street1": "8401 Medical Plaza Dr, Substance Useite 300",
-    "city": "Charlotte",
-    "phone": "704-316-6561",
-    "website": "https://charlottecommunityhealthclinic.org/",
-    "latitude": 35.31910255,
-    "longitude": -80.7767231,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Charlotte Rescue Mission - Men's Recovery",
-    "street1": "915 West 1st Street",
-    "city": "Charlotte",
-    "phone": "704-333-4673",
-    "website": "https://www.charlotterescuemission.org",
-    "latitude": 35.229507,
-    "longitude": -80.8563745,
-    "types": "Substance Use"
-  },
-  {
-    "facility_name": "Charlotte Rescue Mission - Women's Recovery",
-    "street1": "2855 West Boulevard",
-    "city": "Charlotte",
-    "phone": "704-333-4673",
-    "website": "https://www.charlotterescuemission.org",
-    "latitude": 35.20772933,
-    "longitude": -80.91159207,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Family First Community Servs LLC",
-    "street1": "3705 Latrobe Drive",
-    "city": "Charlotte",
-    "phone": "704-364-3989",
-    "website": "https://www.familyfirstcommunity.com",
-    "latitude": 35.195993,
-    "longitude": -80.7965011,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Kintegra at Pinewood Elementary - Clt",
-    "street1": "805 Seneca Pl",
-    "city": "Charlotte",
-    "phone": "980-343-5825",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.16601359,
-    "longitude": -80.86431432,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Monarch Behavioral Health Outpatient Office - Mecklenburg",
-    "street1": "3057 Freedom Drive",
-    "city": "Charlotte",
-    "phone": "704-525-3255",
-    "website": "https://monarchnc.org/resource/outpatient-services-mecklenburg-county/",
-    "latitude": 35.24157431,
-    "longitude": -80.88860166,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Kintegra Health Admin - New Hope",
-    "street1": "504 S New Hope Rd",
-    "city": "Gastonia",
-    "phone": "704-874-1900",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.25823829,
-    "longitude": -81.14893056,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at CaroMont Women Health - Belmont",
-    "street1": "2000 Caromont Pkwy, Substance Useite 400",
-    "city": "Belmont",
-    "phone": "704-865-7416",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.2587759,
-    "longitude": -81.03389464,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Costner Elementary",
-    "street1": "353 Old Loop Rd",
-    "city": "Dallas",
-    "phone": "704-922-3522",
-    "website": "https://www.kintegra.org/locations/kintegra-at-costner-elementary/",
-    "latitude": 35.32757804,
-    "longitude": -81.22721334,
-    "types": "Health Care Centers (HRSA) - School Based"
-  },
-  {
-    "facility_name": "Kintegra at Holbrook Middle School",
-    "street1": "418 S Church St",
-    "city": "Lowell",
-    "phone": "704-836-9607",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.265495,
-    "longitude": -81.10582386,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Love Memorial Elementary",
-    "street1": "1463 Love Memorial School Rd",
-    "city": "Lincolnton",
-    "phone": "704-735-5649",
-    "website": "https://www.kintegra.org/locations/kintegra-at-love-memorial-elementary/",
-    "latitude": 35.44931743,
-    "longitude": -81.2761629,
-    "types": "Health Care Centers (HRSA) - School Based"
-  },
-  {
-    "facility_name": "Kintegra at Pumpkin Center Primary",
-    "street1": "3970 King Wilkinson Rd",
-    "city": "Lincolnton",
-    "phone": "704-736-1394",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.51754943,
-    "longitude": -81.13618998,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "BrightView Salisbury Addiction Treatment Center",
-    "street1": "1930 Jake Alexander Blvd W Suite 1000",
-    "city": "Salisbury",
-    "phone": "888-501-9865",
-    "website": "https://www.brightviewhealth.com/locations/salisbury-addiction-treatment-center/",
-    "latitude": 35.691835,
-    "longitude": -80.511527,
-    "types": "Substance Use Treatment, Opioid Treatment Programs, Medication Assisted Treatment (MAT), etc"
-  },
-  {
-    "facility_name": "Daymark Recovery Services",
-    "street1": "2129 Statesville Boulevard",
-    "city": "Salisbury",
-    "phone": "704-633-3616",
-    "website": "https://www.daymarkrecovery.org",
-    "latitude": 35.693257,
-    "longitude": -80.5185791,
-    "types": "Substance Use, Mental Health"
-  },
-  {
     "facility_name": "Amity Medical Group Inc - N Tryon Rd",
     "street1": "7945 N Tryon St Suite 112",
     "city": "Charlotte",
@@ -837,7 +897,7 @@
     "website": "https://www.zenithhopecenter.com/",
     "latitude": 35.2507765,
     "longitude": -80.781211,
-    "types": "Opioid Treatment Programs, Substance Use"
+    "types": "Substance Use, Opioid Treatment Programs"
   },
   {
     "facility_name": "Absolute Advocacy LLC - Concord",
@@ -928,116 +988,6 @@
     "latitude": 35.61533355,
     "longitude": -80.65283538,
     "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "New Season Treatment Center - Charlotte",
-    "street1": "3315 Wilkinson Boulevard",
-    "city": "Charlotte",
-    "phone": "704-697-0044",
-    "website": "https://www.NewSeason.com/",
-    "latitude": 35.2240138,
-    "longitude": -80.8952361,
-    "types": "Substance Use"
-  },
-  {
-    "facility_name": "Newport Academy Teen and Adolescent Residential",
-    "street1": "9518 Brief Road",
-    "city": "Charlotte",
-    "phone": "844-734-0923",
-    "website": "https://www.newportacademy.com/locations/residential-north-carolina/",
-    "latitude": 35.1808941,
-    "longitude": -80.6029659,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Ophelia Garmon-Brown Medical Clinic",
-    "street1": "3400 Shamrock Dr",
-    "city": "Charlotte",
-    "phone": "704-316-6561",
-    "website": "https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/",
-    "latitude": 35.23294744,
-    "longitude": -80.76988824,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Tuttle Elementary",
-    "street1": "2872 Water Plant Rd",
-    "city": "Maiden",
-    "phone": "828-428-3080",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.5892378,
-    "longitude": -81.15749351,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Springfield Elementary",
-    "street1": "900 S Main St",
-    "city": "Stanley",
-    "phone": "704-836-9106",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.347949,
-    "longitude": -81.09623345,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at W C Friday Middle",
-    "street1": "1221 Ratchford Dr",
-    "city": "Dallas",
-    "phone": "704-922-5297",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.33399041,
-    "longitude": -81.18337146,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Addiction Recovery Medical Services",
-    "street1": "536 Signal Hill Drive Ext.",
-    "city": "Statesville",
-    "phone": "(704) 872-0234",
-    "website": "https://www.medicarelist.com/mental-health/addiction-recovery-medical-services-statesville-nc/",
-    "latitude": 35.802657,
-    "longitude": -80.851237,
-    "types": "Opioid Treatment Programs"
-  },
-  {
-    "facility_name": "Little Gerald Services",
-    "street1": "221 South Tradd Street",
-    "city": "Statesville",
-    "phone": "980-223-2547",
-    "website": "https://www.lgservicesnc.org",
-    "latitude": 35.7839107,
-    "longitude": -80.8850914,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Integrated Care of Greater Hickory ICGH Lincolnton",
-    "street1": "200 Gamble Drive",
-    "city": "Lincolnton",
-    "phone": "704-240-3066",
-    "website": "https://www.integratedcarehickory.com",
-    "latitude": 35.4704967,
-    "longitude": -81.2360281,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Kintegra at S Ray Lowder Elementary",
-    "street1": "350 Kennedy Dr",
-    "city": "Lincolnton",
-    "phone": "704-735-2741",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.46307653,
-    "longitude": -81.24536369,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Carolina Energetics PC",
-    "street1": "310 Mocksville Avenue",
-    "city": "Salisbury",
-    "phone": "704-762-9630",
-    "website": "https://carolinaenergetics.com/",
-    "latitude": 35.6785816,
-    "longitude": -80.4710708,
-    "types": "Substance Use"
   },
   {
     "facility_name": "CRCHC Mobile Dental Unit",
@@ -1177,666 +1127,6 @@
     "website": "https://www.kintegra.org",
     "latitude": 35.45934064,
     "longitude": -81.1674093,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Alexander Youth Network PRTF",
-    "street1": "6220 Thermal Road",
-    "city": "Charlotte",
-    "phone": "704-366-8712",
-    "website": "https://www.alexanderyouthnetwork.org",
-    "latitude": 35.1581914,
-    "longitude": -80.7575986,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Charlotte Community Health Clinic - Express Care",
-    "street1": "3622 Central Ave",
-    "city": "Charlotte",
-    "phone": "704-316-6561",
-    "website": "https://charlottecommunityhealth.org/en/",
-    "latitude": 35.21556208,
-    "longitude": -80.78347246,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "NC Treatment Center LLC - Queen City",
-    "street1": "4949 Albemarle Road",
-    "city": "Charlotte",
-    "phone": "704-532-4262",
-    "website": "https://www.nctreatmentcenters.com",
-    "latitude": 35.2012816,
-    "longitude": -80.7631398,
-    "types": "Substance Use, Opioid Treatment Programs"
-  },
-  {
-    "facility_name": "Kintegra at Balls Creek Elementary",
-    "street1": "2620 Balls Creek Rd",
-    "city": "Newton",
-    "phone": "828-464-4766",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.63012007,
-    "longitude": -81.12808594,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at South Newton",
-    "street1": "306 W I St",
-    "city": "Newton",
-    "phone": "828-464-4061",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.65519504,
-    "longitude": -81.22869661,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Community Public Charter School",
-    "street1": "185 Mariposa Rd",
-    "city": "Stanley",
-    "phone": "704-931-4418",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.37309081,
-    "longitude": -81.09463091,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Forestview High School",
-    "street1": "5545 Union Rd",
-    "city": "Gastonia",
-    "phone": "704-861-2625",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.18346194,
-    "longitude": -81.13563058,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Hunter Huss High School",
-    "street1": "1518 Edgefield Ave",
-    "city": "Gastonia",
-    "phone": "704-866-6610",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.24031287,
-    "longitude": -81.20653016,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Piedmont Elementary",
-    "street1": "119 E 2nd Ave",
-    "city": "Gastonia",
-    "phone": "704-853-2428",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.26024835,
-    "longitude": -81.18055657,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Stuart Cramer High",
-    "street1": "101 Lakewood Rd",
-    "city": "Belmont",
-    "phone": "704-866-5700",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.24544151,
-    "longitude": -81.05906818,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Woodhill Elementary",
-    "street1": "1027 Woodhill Dr",
-    "city": "Gastonia",
-    "phone": "704-866-6295",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.27863431,
-    "longitude": -81.18040687,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Carolina Specialty Care PA",
-    "street1": "293 Old Mocksville Road",
-    "city": "Statesville",
-    "phone": "704-872-8711",
-    "website": "https://www.carolinaspecialtycare.com",
-    "latitude": 35.8228361,
-    "longitude": -80.8319833,
-    "types": "Substance Use"
-  },
-  {
-    "facility_name": "Kintegra at Iredell County",
-    "street1": "318 Turnersburg Hwy",
-    "city": "Statesville",
-    "phone": "704-874-9005",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.82004951,
-    "longitude": -80.87546569,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Mitchell",
-    "street1": "500 W Broad St",
-    "city": "Statesville",
-    "phone": "704-878-3200",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.78296189,
-    "longitude": -80.89413051,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Lincolnton High School",
-    "street1": "803 N Aspen St",
-    "city": "Lincolnton",
-    "phone": "704-736-4234",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.4791731,
-    "longitude": -81.26063476,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "CRCHC Homeless Clinic at",
-    "street1": "226 N Long St",
-    "city": "Salisbury",
-    "phone": "704-637-6838",
-    "website": "https://www.crchc.org",
-    "latitude": 35.66629582,
-    "longitude": -80.46467063,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Dilworth Center",
-    "street1": "2240 Park Road",
-    "city": "Charlotte",
-    "phone": "704-372-6969",
-    "website": "https://www.dilworthcenter.org",
-    "latitude": 35.198437,
-    "longitude": -80.8533991,
-    "types": "Substance Use"
-  },
-  {
-    "facility_name": "HopeWay",
-    "street1": "1717 Sharon Road West",
-    "city": "Charlotte",
-    "phone": "980-859-2106",
-    "website": "https://hopeway.org",
-    "latitude": 35.118824,
-    "longitude": -80.8734945,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Novant Presbyterian Medical Center Behavioral Health Services",
-    "street1": "200 Hawthorne Lane",
-    "city": "Charlotte",
-    "phone": "704-384-4000",
-    "website": "https://www.novanthealth.org/locations/medical-centers/presbyterian-medical-center/",
-    "latitude": 35.2128384,
-    "longitude": -80.8233351,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Shuford",
-    "street1": "810 HunSubstance Usecker Dr NE",
-    "city": "Conover",
-    "phone": "828-464-1973",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.72012612,
-    "longitude": -81.20019168,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra Behavioral Health - Gastonia",
-    "street1": "409 S Oakland St",
-    "city": "Gastonia",
-    "phone": "704-874-9005",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.25849988,
-    "longitude": -81.18024971,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra Customer Substance Usepport",
-    "street1": "613 East Franklin Boulevard",
-    "city": "Gastonia",
-    "phone": "704-874-3316",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.26229777,
-    "longitude": -81.17242327,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra Family Medicine - X-Ray Drive",
-    "street1": "1021 X Ray Dr",
-    "city": "Gastonia",
-    "phone": "704-867-2341",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.27558111,
-    "longitude": -81.13802344,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Highland School of Technology",
-    "street1": "1600 N Morris St",
-    "city": "Gastonia",
-    "phone": "704-866-6105",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.28040825,
-    "longitude": -81.19068836,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Lowell Elementary",
-    "street1": "1500 Power Dr",
-    "city": "Lowell",
-    "phone": "704-836-9118",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.27818001,
-    "longitude": -81.09055002,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Mt. Holly Middle",
-    "street1": "124 S Hawthorne St",
-    "city": "Mount Holly",
-    "phone": "704-836-9610",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.29706867,
-    "longitude": -81.02366251,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Pleasant Ridge Elementary",
-    "street1": "1260 Floyd Ln",
-    "city": "Gastonia",
-    "phone": "704-866-6096",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.250014,
-    "longitude": -81.20576003,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Robinson",
-    "street1": "3122 Union Rd",
-    "city": "Gastonia",
-    "phone": "704-866-6607",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.21313962,
-    "longitude": -81.16413793,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Addiction Recovery Medical Services",
-    "street1": "536 Signal Hill Drive Extention",
-    "city": "Statesville",
-    "phone": "704-872-0234 x319",
-    "website": "https://www.armscanhelp.com",
-    "latitude": 35.8032413,
-    "longitude": -80.8512065,
-    "types": "Substance Use"
-  },
-  {
-    "facility_name": "RAPHA Healthcare Services",
-    "street1": "207 South Broad Street",
-    "city": "Mooresville",
-    "phone": "704-912-1426",
-    "website": "https://raphahealthcare.us/about-us",
-    "latitude": 35.582289,
-    "longitude": -80.81458036,
-    "types": "Mental Health, Substance Use"
-  },
-  {
-    "facility_name": "Kintegra at Rock Springs Elementary",
-    "street1": "3633 N NC 16 Business Hwy",
-    "city": "Denver",
-    "phone": "704-483-2281",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.52950584,
-    "longitude": -81.02573326,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Anuvia Prevention and Recovery Center - Main Campus",
-    "street1": "100 Billingsley Road",
-    "city": "Charlotte",
-    "phone": "704-376-7447",
-    "website": "https://www.anuvia.org",
-    "latitude": 35.1902095,
-    "longitude": -80.8098636,
-    "types": "Mental Health, Substance Use"
-  },
-  {
-    "facility_name": "Atrium Health Mindy Ellen Levine Behavioral Health Center",
-    "street1": "16740 Davidson Concord Road",
-    "city": "Davidson",
-    "phone": "704-801-9400",
-    "website": "https://atriuMental Healthealth.org",
-    "latitude": 35.4493568,
-    "longitude": -80.7851299,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Blanchard Institute",
-    "street1": "19902 North Cove Road",
-    "city": "Huntersville",
-    "phone": "704-584-4111",
-    "website": "https://theblanchardinstitute.com",
-    "latitude": 35.479538,
-    "longitude": -80.892937,
-    "types": "Substance Use, Mental Health"
-  },
-  {
-    "facility_name": "Kintegra at Turning Point Middle",
-    "street1": "2300 W Substance Usegar Creek Rd",
-    "city": "Charlotte",
-    "phone": "980-343-5681",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.2950112,
-    "longitude": -80.79657346,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "McLeod Centers for Wellbeing Charlotte",
-    "street1": "500 Archdale Drive",
-    "city": "Charlotte",
-    "phone": "704-332-9001",
-    "website": "https://www.mcleodcenters.org",
-    "latitude": 35.1508862,
-    "longitude": -80.892194,
-    "types": "Substance Use"
-  },
-  {
-    "facility_name": "Daymark Recovery Services",
-    "street1": "284 Executive Park Drive Suite 160",
-    "city": "Concord",
-    "phone": "704-939-1100 x1272",
-    "website": "https://www.daymarkrecovery.org",
-    "latitude": 35.4525795,
-    "longitude": -80.598832,
-    "types": "Substance Use, Mental Health"
-  },
-  {
-    "facility_name": "Kintegra at Claremont",
-    "street1": "3384 E Main St",
-    "city": "Claremont",
-    "phone": "828-459-7921",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.71657311,
-    "longitude": -81.14293373,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Beaty Recovery Services",
-    "street1": "436 East Long Avenue, Suite 2",
-    "city": "Gastonia",
-    "phone": "704-864-3900",
-    "website": "https://beatyrecovery.com",
-    "latitude": 35.264985,
-    "longitude": -81.174848,
-    "types": "Substance Use"
-  },
-  {
-    "facility_name": "Flynn Fellowship Home of Gastonia Inc",
-    "street1": "311 South Marietta Street",
-    "city": "Gastonia",
-    "phone": "704-865-9395",
-    "website": "https://www.flynnhome.info/",
-    "latitude": 35.2597536,
-    "longitude": -81.1821293,
-    "types": "Substance Use"
-  },
-  {
-    "facility_name": "Kintegra at Belmont Central Elementary",
-    "street1": "310 Eagle Rd",
-    "city": "Belmont",
-    "phone": "704-836-9137",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.24114033,
-    "longitude": -81.05069264,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Gardner Park Elementary",
-    "street1": "738 Armstrong Park Rd",
-    "city": "Gastonia",
-    "phone": "704-866-6082",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.25070999,
-    "longitude": -81.13279003,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Piedmont Community Charter School   High School Campus",
-    "street1": "2596 Robinwood Rd",
-    "city": "Gastonia",
-    "phone": "704-271-2411",
-    "website": "https://www.kintegra.org/locations/kintegra-at-piedmont-community-charter-high-school/",
-    "latitude": 35.22828375,
-    "longitude": -81.15345117,
-    "types": "Health Care Centers (HRSA)"
-  },
-  {
-    "facility_name": "Daymark Recovery Services",
-    "street1": "913 Carolina Avenue North",
-    "city": "Statesville",
-    "phone": "704-873-1114",
-    "website": "https://www.daymarkrecovery.org",
-    "latitude": 35.8059406,
-    "longitude": -80.8779952,
-    "types": "Mental Health, Substance Use"
-  },
-  {
-    "facility_name": "Daymark Recovery Services",
-    "street1": "524 Signal Hill Drive Extension",
-    "city": "Statesville",
-    "phone": "704-871-1045",
-    "website": "https://www.daymarkrecovery.org",
-    "latitude": 35.8030977,
-    "longitude": -80.8507093,
-    "types": "Substance Use, Mental Health"
-  },
-  {
-    "facility_name": "Kintegra Family Medicine - Lincolnton",
-    "street1": "212 Gamble Dr",
-    "city": "Lincolnton",
-    "phone": "704-735-7145",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.4697101,
-    "longitude": -81.23571863,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Battleground Elementary",
-    "street1": "301 Jeb Seagle Dr",
-    "city": "Lincolnton",
-    "phone": "704-736-1626",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.47887407,
-    "longitude": -81.26411174,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Pumpkin Center Intermediate",
-    "street1": "3980 King Wilkinson Rd",
-    "city": "Lincolnton",
-    "phone": "704-736-1504",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.51693919,
-    "longitude": -81.13511081,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "A Caring Home Bonnies Home for Youth",
-    "street1": "8616 Nations Ford Road",
-    "city": "Charlotte",
-    "phone": "704-525-2840",
-    "website": "https://www.drugrehabcharlotte.com/drug-rehab/NC/Charlotte/A-Caring-Home.htm",
-    "latitude": 35.13976983,
-    "longitude": -80.89318632,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Amity Medical Group Inc - Monroe Rd",
-    "street1": "9835 Monroe Rd, Suite B",
-    "city": "Charlotte",
-    "phone": "704-322-4065",
-    "website": "https://www.amitymed.org",
-    "latitude": 35.13803241,
-    "longitude": -80.73797456,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "C.W. Williams Community Health Center, Inc.",
-    "street1": "800 Clanton Road",
-    "city": "Charlotte",
-    "phone": "866-299-4968",
-    "website": "https://www.cwwilliams.org",
-    "latitude": 35.19929901,
-    "longitude": -80.8830203,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Charlotte Community Health Clinic - West Clinic",
-    "street1": "5301 Wilkinson Blvd",
-    "city": "Charlotte",
-    "phone": "704-316-6561",
-    "website": "https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/",
-    "latitude": 35.23170906,
-    "longitude": -80.92680845,
-    "types": "Health Care Centers, Health Care Centers (HRSA)"
-  },
-  {
-    "facility_name": "Dave Cathcart Pediatric Clinic",
-    "street1": "769 N Wendover Rd",
-    "city": "Charlotte",
-    "phone": "704-316-6561",
-    "website": "https://charlottecommunityhealth.org/en/",
-    "latitude": 35.19034018,
-    "longitude": -80.79902592,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Genesis Project 1 Inc",
-    "street1": "5104 Reagan Drive",
-    "city": "Charlotte",
-    "phone": "704-596-0505 x102",
-    "website": "https://www.genproject1.com",
-    "latitude": 35.276591,
-    "longitude": -80.7962346,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "New Beginnings of the Southern Piedmont LLC",
-    "street1": "1508 Cleveland Avenue",
-    "city": "Charlotte",
-    "phone": "704-334-6574",
-    "website": "https://yourfirststep.org/treatment-center/new-beginnings-of-southern-piedmont-llc-charlotte-nc/",
-    "latitude": 35.2135352,
-    "longitude": -80.8539313,
-    "types": "Mental Health, Substance Use"
-  },
-  {
-    "facility_name": "Newport Academy Teen and Adolescent Outpatient",
-    "street1": "9101 Pineville Matthews Road Suite C2",
-    "city": "Pineville",
-    "phone": "877-820-6371",
-    "website": "https://www.newportacademy.com/locations/outpatient/north-carolina/",
-    "latitude": 35.08719279,
-    "longitude": -80.87171166,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "McLeod Centers for Wellbeing",
-    "street1": "300 Copperfield Blvd. Suite 105",
-    "city": "Concord",
-    "phone": "704-782-3131",
-    "website": "https://www.mcleodcenters.org/about/our-locations/",
-    "latitude": 35.3949,
-    "longitude": -80.5606,
-    "types": "Opioid Treatment Programs"
-  },
-  {
-    "facility_name": "Catawba Valley Family Medicine - Claremont",
-    "street1": "3114 W Main St",
-    "city": "Claremont",
-    "phone": "828-459-7324",
-    "website": "https://www.kintegra.org/locations/catawba-valley-family-medicine-claremont/",
-    "latitude": 35.71455278,
-    "longitude": -81.15221677,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Bandys High",
-    "street1": "5040 E Bandys Xrd",
-    "city": "Catawba",
-    "phone": "828-241-1471",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.64273799,
-    "longitude": -81.08487503,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra Adult and Pediatric Medicine - X Ray Dr",
-    "street1": "2721 X Ray Dr",
-    "city": "Gastonia",
-    "phone": "704-874-2255",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.27685424,
-    "longitude": -81.14080992,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at McAdenville Elementary",
-    "street1": "275 Wesleyan Dr",
-    "city": "McAdenville",
-    "phone": "704-836-9117",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.25339497,
-    "longitude": -81.07727141,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Kintegra at Warlick Academy",
-    "street1": "1316 Spencer Mountain Rd",
-    "city": "Gastonia",
-    "phone": "704-836-9608",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.28220525,
-    "longitude": -81.13349319,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Behavioral Health Services of Lake Norman",
-    "street1": "125 Overhill Drive, Suite 105",
-    "city": "Mooresville",
-    "phone": "704-450-8904",
-    "website": "https://NPCtherapy.com",
-    "latitude": 35.5991162,
-    "longitude": -80.8490099,
-    "types": "Substance Use, Mental Health"
-  },
-  {
-    "facility_name": "Integrated Care of Greater Hickory",
-    "street1": "523 Brookdale Drive",
-    "city": "Statesville",
-    "phone": "828-322-5915",
-    "website": "https://www.integratedcarehickory.com",
-    "latitude": 35.7978436,
-    "longitude": -80.8776301,
-    "types": "Mental Health"
-  },
-  {
-    "facility_name": "Kintegra Mobile Dentistry",
-    "street1": "518 Brookdale Dr",
-    "city": "Statesville",
-    "phone": "833-764-4537",
-    "website": "https://www.kintegra.org",
-    "latitude": 35.798174,
-    "longitude": -80.87637479,
-    "types": "Health Care Centers"
-  },
-  {
-    "facility_name": "Salisbury Health Center",
-    "street1": "330 Jake Alexander Boulevard W Suite 103",
-    "city": "Salisbury",
-    "phone": "704-792-2242",
-    "website": "https://www.crchc.org/salisbury-health-center/",
-    "latitude": 35.65677304,
-    "longitude": -80.49963606,
     "types": "Health Care Centers"
   },
   {
@@ -1997,7 +1287,7 @@
     "website": "https://www.kintegra.org",
     "latitude": 35.7699184,
     "longitude": -80.88475485,
-    "types": "Health Care Centers, Health Care Centers (HRSA)"
+    "types": "Health Care Centers (HRSA), Health Care Centers"
   },
   {
     "facility_name": "New Vision Home",
@@ -2027,7 +1317,7 @@
     "website": "https://www.freedomdetoxnc.com",
     "latitude": 35.2771484,
     "longitude": -81.1378357,
-    "types": "Mental Health, Substance Use"
+    "types": "Substance Use, Mental Health"
   },
   {
     "facility_name": "Kintegra Pediatric Dentistry - Gastonia",
@@ -2217,7 +1507,7 @@
     "website": "https://www.changinglivesmatterllc.net",
     "latitude": 35.4815513,
     "longitude": -81.2083469,
-    "types": "Mental Health, Substance Use"
+    "types": "Substance Use, Mental Health"
   },
   {
     "facility_name": "Kintegra Family Dentistry - Lincolnton",
@@ -2248,5 +1538,715 @@
     "latitude": 35.6788375,
     "longitude": -80.5040956,
     "types": "Opioid Treatment Programs"
+  },
+  {
+    "facility_name": "Dilworth Center",
+    "street1": "2240 Park Road",
+    "city": "Charlotte",
+    "phone": "704-372-6969",
+    "website": "https://www.dilworthcenter.org",
+    "latitude": 35.198437,
+    "longitude": -80.8533991,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "HopeWay",
+    "street1": "1717 Sharon Road West",
+    "city": "Charlotte",
+    "phone": "980-859-2106",
+    "website": "https://hopeway.org",
+    "latitude": 35.118824,
+    "longitude": -80.8734945,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Novant Presbyterian Medical Center Behavioral Health Services",
+    "street1": "200 Hawthorne Lane",
+    "city": "Charlotte",
+    "phone": "704-384-4000",
+    "website": "https://www.novanthealth.org/locations/medical-centers/presbyterian-medical-center/",
+    "latitude": 35.2128384,
+    "longitude": -80.8233351,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Shuford",
+    "street1": "810 HunSubstance Usecker Dr NE",
+    "city": "Conover",
+    "phone": "828-464-1973",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.72012612,
+    "longitude": -81.20019168,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra Behavioral Health - Gastonia",
+    "street1": "409 S Oakland St",
+    "city": "Gastonia",
+    "phone": "704-874-9005",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.25849988,
+    "longitude": -81.18024971,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra Customer Substance Usepport",
+    "street1": "613 East Franklin Boulevard",
+    "city": "Gastonia",
+    "phone": "704-874-3316",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.26229777,
+    "longitude": -81.17242327,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra Family Medicine - X-Ray Drive",
+    "street1": "1021 X Ray Dr",
+    "city": "Gastonia",
+    "phone": "704-867-2341",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.27558111,
+    "longitude": -81.13802344,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Highland School of Technology",
+    "street1": "1600 N Morris St",
+    "city": "Gastonia",
+    "phone": "704-866-6105",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.28040825,
+    "longitude": -81.19068836,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Lowell Elementary",
+    "street1": "1500 Power Dr",
+    "city": "Lowell",
+    "phone": "704-836-9118",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.27818001,
+    "longitude": -81.09055002,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Mt. Holly Middle",
+    "street1": "124 S Hawthorne St",
+    "city": "Mount Holly",
+    "phone": "704-836-9610",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.29706867,
+    "longitude": -81.02366251,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Pleasant Ridge Elementary",
+    "street1": "1260 Floyd Ln",
+    "city": "Gastonia",
+    "phone": "704-866-6096",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.250014,
+    "longitude": -81.20576003,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Robinson",
+    "street1": "3122 Union Rd",
+    "city": "Gastonia",
+    "phone": "704-866-6607",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.21313962,
+    "longitude": -81.16413793,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Addiction Recovery Medical Services",
+    "street1": "536 Signal Hill Drive Extention",
+    "city": "Statesville",
+    "phone": "704-872-0234 x319",
+    "website": "https://www.armscanhelp.com",
+    "latitude": 35.8032413,
+    "longitude": -80.8512065,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "RAPHA Healthcare Services",
+    "street1": "207 South Broad Street",
+    "city": "Mooresville",
+    "phone": "704-912-1426",
+    "website": "https://raphahealthcare.us/about-us",
+    "latitude": 35.582289,
+    "longitude": -80.81458036,
+    "types": "Substance Use, Mental Health"
+  },
+  {
+    "facility_name": "Kintegra at Rock Springs Elementary",
+    "street1": "3633 N NC 16 Business Hwy",
+    "city": "Denver",
+    "phone": "704-483-2281",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.52950584,
+    "longitude": -81.02573326,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Atrium Health Mercy Detox",
+    "street1": "2001 Vail Avenue",
+    "city": "Charlotte",
+    "phone": "704-304-5000",
+    "website": "https://atriumhealth.org/locations/detail/atrium-health-mercy",
+    "latitude": 35.2100301,
+    "longitude": -80.8217625,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "Day by Day Family Services",
+    "street1": "6608 East WT Harris Boulevard",
+    "city": "Charlotte",
+    "phone": "704-405-4265",
+    "website": "https://www.daybydayfamilyservices.com",
+    "latitude": 35.2295583,
+    "longitude": -80.728696,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Harmony Recovery Center",
+    "street1": "11403 North Tryon Street",
+    "city": "Charlotte",
+    "phone": "704-970-4106",
+    "website": "https://harmonyrecoverync.com",
+    "latitude": 35.3355303,
+    "longitude": -80.7164397,
+    "types": "Substance Use, Mental Health"
+  },
+  {
+    "facility_name": "Kintegra at Turning Point Academy",
+    "street1": "8701 Moores Chapel Rd",
+    "city": "Charlotte",
+    "phone": "980-343-5681",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.27390159,
+    "longitude": -80.95057064,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "CMC Northeast Partial Hospitalization Program",
+    "street1": "675 Memorial Boulevard",
+    "city": "Concord",
+    "phone": "704-403-1831",
+    "website": "https://atriuMental Healthealth.org",
+    "latitude": 35.4380102,
+    "longitude": -80.6024255,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Kintegra at Maiden",
+    "street1": "201 N Main Ave",
+    "city": "Maiden",
+    "phone": "828-428-8769",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.57839086,
+    "longitude": -81.21083041,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Maiden Middle School",
+    "street1": "518 N C Ave",
+    "city": "Maiden",
+    "phone": "828-438-2326",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.58099998,
+    "longitude": -81.21778521,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "CaroMont Psychiatric Associates",
+    "street1": "1337 East Garrison Boulevard",
+    "city": "Gastonia",
+    "phone": "704-865-3848",
+    "website": "https://caromonthealth.org/locations/caromont-regional-medical-center/",
+    "latitude": 35.25235178,
+    "longitude": -81.16150008,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Senior TLC - Gastonia",
+    "street1": "1875 Remount Rd",
+    "city": "Gastonia",
+    "phone": "704-741-4360",
+    "website": "https://www.seniortlc.org/gastonia",
+    "latitude": 35.26876813,
+    "longitude": -81.14423753,
+    "types": "Health Care Centers (HRSA)"
+  },
+  {
+    "facility_name": "Southern Family Medicine Inc Main",
+    "street1": "400 East Statesville Avenue",
+    "city": "Mooresville",
+    "phone": "704-360-8486",
+    "website": "https://www.southernfamilymedicine.org",
+    "latitude": 35.5804698,
+    "longitude": -80.8038108,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "Kintegra at St James Elementary",
+    "street1": "1774 Saint James Church Rd",
+    "city": "Denver",
+    "phone": "704-736-1958",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.48534268,
+    "longitude": -81.01632047,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Troyer Medical",
+    "street1": "107 South Central Avenue",
+    "city": "Landis",
+    "phone": "704-855-2101",
+    "website": "https://www.troyermed.com/",
+    "latitude": 35.5461601,
+    "longitude": -80.6095554,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "York County Treatment Center Metro Treatment of South Carolina LP",
+    "street1": "377 Rubin Center Drive",
+    "city": "Fort Mill",
+    "phone": "803-547-7238",
+    "website": "https://www.drug-rehabs.org/rehab-center/York-County-Treatment-Center_Fort-Mill_SC.htm",
+    "latitude": 35.0949509,
+    "longitude": -80.9414226,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "New Season Treatment Center - Charlotte",
+    "street1": "3315 Wilkinson Boulevard",
+    "city": "Charlotte",
+    "phone": "704-697-0044",
+    "website": "https://www.NewSeason.com/",
+    "latitude": 35.2240138,
+    "longitude": -80.8952361,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "Newport Academy Teen and Adolescent Residential",
+    "street1": "9518 Brief Road",
+    "city": "Charlotte",
+    "phone": "844-734-0923",
+    "website": "https://www.newportacademy.com/locations/residential-north-carolina/",
+    "latitude": 35.1808941,
+    "longitude": -80.6029659,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Ophelia Garmon-Brown Medical Clinic",
+    "street1": "3400 Shamrock Dr",
+    "city": "Charlotte",
+    "phone": "704-316-6561",
+    "website": "https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/",
+    "latitude": 35.23294744,
+    "longitude": -80.76988824,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Tuttle Elementary",
+    "street1": "2872 Water Plant Rd",
+    "city": "Maiden",
+    "phone": "828-428-3080",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.5892378,
+    "longitude": -81.15749351,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Springfield Elementary",
+    "street1": "900 S Main St",
+    "city": "Stanley",
+    "phone": "704-836-9106",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.347949,
+    "longitude": -81.09623345,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at W C Friday Middle",
+    "street1": "1221 Ratchford Dr",
+    "city": "Dallas",
+    "phone": "704-922-5297",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.33399041,
+    "longitude": -81.18337146,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Addiction Recovery Medical Services",
+    "street1": "536 Signal Hill Drive Ext.",
+    "city": "Statesville",
+    "phone": "(704) 872-0234",
+    "website": "https://www.medicarelist.com/mental-health/addiction-recovery-medical-services-statesville-nc/",
+    "latitude": 35.802657,
+    "longitude": -80.851237,
+    "types": "Opioid Treatment Programs"
+  },
+  {
+    "facility_name": "Little Gerald Services",
+    "street1": "221 South Tradd Street",
+    "city": "Statesville",
+    "phone": "980-223-2547",
+    "website": "https://www.lgservicesnc.org",
+    "latitude": 35.7839107,
+    "longitude": -80.8850914,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Integrated Care of Greater Hickory ICGH Lincolnton",
+    "street1": "200 Gamble Drive",
+    "city": "Lincolnton",
+    "phone": "704-240-3066",
+    "website": "https://www.integratedcarehickory.com",
+    "latitude": 35.4704967,
+    "longitude": -81.2360281,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Kintegra at S Ray Lowder Elementary",
+    "street1": "350 Kennedy Dr",
+    "city": "Lincolnton",
+    "phone": "704-735-2741",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.46307653,
+    "longitude": -81.24536369,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Carolina Energetics PC",
+    "street1": "310 Mocksville Avenue",
+    "city": "Salisbury",
+    "phone": "704-762-9630",
+    "website": "https://carolinaenergetics.com/",
+    "latitude": 35.6785816,
+    "longitude": -80.4710708,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "A Caring Home Bonnies Home for Youth",
+    "street1": "8616 Nations Ford Road",
+    "city": "Charlotte",
+    "phone": "704-525-2840",
+    "website": "https://www.drugrehabcharlotte.com/drug-rehab/NC/Charlotte/A-Caring-Home.htm",
+    "latitude": 35.13976983,
+    "longitude": -80.89318632,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Amity Medical Group Inc - Monroe Rd",
+    "street1": "9835 Monroe Rd, Suite B",
+    "city": "Charlotte",
+    "phone": "704-322-4065",
+    "website": "https://www.amitymed.org",
+    "latitude": 35.13803241,
+    "longitude": -80.73797456,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "C.W. Williams Community Health Center, Inc.",
+    "street1": "800 Clanton Road",
+    "city": "Charlotte",
+    "phone": "866-299-4968",
+    "website": "https://www.cwwilliams.org",
+    "latitude": 35.19929901,
+    "longitude": -80.8830203,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Charlotte Community Health Clinic - West Clinic",
+    "street1": "5301 Wilkinson Blvd",
+    "city": "Charlotte",
+    "phone": "704-316-6561",
+    "website": "https://charlottecommunityhealth.org/en/for-patients/hours-and-locations/",
+    "latitude": 35.23170906,
+    "longitude": -80.92680845,
+    "types": "Health Care Centers (HRSA), Health Care Centers"
+  },
+  {
+    "facility_name": "Dave Cathcart Pediatric Clinic",
+    "street1": "769 N Wendover Rd",
+    "city": "Charlotte",
+    "phone": "704-316-6561",
+    "website": "https://charlottecommunityhealth.org/en/",
+    "latitude": 35.19034018,
+    "longitude": -80.79902592,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Genesis Project 1 Inc",
+    "street1": "5104 Reagan Drive",
+    "city": "Charlotte",
+    "phone": "704-596-0505 x102",
+    "website": "https://www.genproject1.com",
+    "latitude": 35.276591,
+    "longitude": -80.7962346,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "New Beginnings of the Southern Piedmont LLC",
+    "street1": "1508 Cleveland Avenue",
+    "city": "Charlotte",
+    "phone": "704-334-6574",
+    "website": "https://yourfirststep.org/treatment-center/new-beginnings-of-southern-piedmont-llc-charlotte-nc/",
+    "latitude": 35.2135352,
+    "longitude": -80.8539313,
+    "types": "Mental Health, Substance Use"
+  },
+  {
+    "facility_name": "Newport Academy Teen and Adolescent Outpatient",
+    "street1": "9101 Pineville Matthews Road Suite C2",
+    "city": "Pineville",
+    "phone": "877-820-6371",
+    "website": "https://www.newportacademy.com/locations/outpatient/north-carolina/",
+    "latitude": 35.08719279,
+    "longitude": -80.87171166,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "McLeod Centers for Wellbeing",
+    "street1": "300 Copperfield Blvd. Suite 105",
+    "city": "Concord",
+    "phone": "704-782-3131",
+    "website": "https://www.mcleodcenters.org/about/our-locations/",
+    "latitude": 35.3949,
+    "longitude": -80.5606,
+    "types": "Opioid Treatment Programs"
+  },
+  {
+    "facility_name": "Catawba Valley Family Medicine - Claremont",
+    "street1": "3114 W Main St",
+    "city": "Claremont",
+    "phone": "828-459-7324",
+    "website": "https://www.kintegra.org/locations/catawba-valley-family-medicine-claremont/",
+    "latitude": 35.71455278,
+    "longitude": -81.15221677,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Bandys High",
+    "street1": "5040 E Bandys Xrd",
+    "city": "Catawba",
+    "phone": "828-241-1471",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.64273799,
+    "longitude": -81.08487503,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra Adult and Pediatric Medicine - X Ray Dr",
+    "street1": "2721 X Ray Dr",
+    "city": "Gastonia",
+    "phone": "704-874-2255",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.27685424,
+    "longitude": -81.14080992,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at McAdenville Elementary",
+    "street1": "275 Wesleyan Dr",
+    "city": "McAdenville",
+    "phone": "704-836-9117",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.25339497,
+    "longitude": -81.07727141,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Warlick Academy",
+    "street1": "1316 Spencer Mountain Rd",
+    "city": "Gastonia",
+    "phone": "704-836-9608",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.28220525,
+    "longitude": -81.13349319,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Behavioral Health Services of Lake Norman",
+    "street1": "125 Overhill Drive, Suite 105",
+    "city": "Mooresville",
+    "phone": "704-450-8904",
+    "website": "https://NPCtherapy.com",
+    "latitude": 35.5991162,
+    "longitude": -80.8490099,
+    "types": "Substance Use, Mental Health"
+  },
+  {
+    "facility_name": "Integrated Care of Greater Hickory",
+    "street1": "523 Brookdale Drive",
+    "city": "Statesville",
+    "phone": "828-322-5915",
+    "website": "https://www.integratedcarehickory.com",
+    "latitude": 35.7978436,
+    "longitude": -80.8776301,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Kintegra Mobile Dentistry",
+    "street1": "518 Brookdale Dr",
+    "city": "Statesville",
+    "phone": "833-764-4537",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.798174,
+    "longitude": -80.87637479,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Salisbury Health Center",
+    "street1": "330 Jake Alexander Boulevard W Suite 103",
+    "city": "Salisbury",
+    "phone": "704-792-2242",
+    "website": "https://www.crchc.org/salisbury-health-center/",
+    "latitude": 35.65677304,
+    "longitude": -80.49963606,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Charlotte Community Health Clinic",
+    "street1": "8401 Medical Plaza Dr, Substance Useite 300",
+    "city": "Charlotte",
+    "phone": "704-316-6561",
+    "website": "https://charlottecommunityhealthclinic.org/",
+    "latitude": 35.31910255,
+    "longitude": -80.7767231,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Charlotte Rescue Mission - Men's Recovery",
+    "street1": "915 West 1st Street",
+    "city": "Charlotte",
+    "phone": "704-333-4673",
+    "website": "https://www.charlotterescuemission.org",
+    "latitude": 35.229507,
+    "longitude": -80.8563745,
+    "types": "Substance Use"
+  },
+  {
+    "facility_name": "Charlotte Rescue Mission - Women's Recovery",
+    "street1": "2855 West Boulevard",
+    "city": "Charlotte",
+    "phone": "704-333-4673",
+    "website": "https://www.charlotterescuemission.org",
+    "latitude": 35.20772933,
+    "longitude": -80.91159207,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Family First Community Servs LLC",
+    "street1": "3705 Latrobe Drive",
+    "city": "Charlotte",
+    "phone": "704-364-3989",
+    "website": "https://www.familyfirstcommunity.com",
+    "latitude": 35.195993,
+    "longitude": -80.7965011,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Kintegra at Pinewood Elementary - Clt",
+    "street1": "805 Seneca Pl",
+    "city": "Charlotte",
+    "phone": "980-343-5825",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.16601359,
+    "longitude": -80.86431432,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Monarch Behavioral Health Outpatient Office - Mecklenburg",
+    "street1": "3057 Freedom Drive",
+    "city": "Charlotte",
+    "phone": "704-525-3255",
+    "website": "https://monarchnc.org/resource/outpatient-services-mecklenburg-county/",
+    "latitude": 35.24157431,
+    "longitude": -80.88860166,
+    "types": "Mental Health"
+  },
+  {
+    "facility_name": "Kintegra Health Admin - New Hope",
+    "street1": "504 S New Hope Rd",
+    "city": "Gastonia",
+    "phone": "704-874-1900",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.25823829,
+    "longitude": -81.14893056,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at CaroMont Women Health - Belmont",
+    "street1": "2000 Caromont Pkwy, Substance Useite 400",
+    "city": "Belmont",
+    "phone": "704-865-7416",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.2587759,
+    "longitude": -81.03389464,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Costner Elementary",
+    "street1": "353 Old Loop Rd",
+    "city": "Dallas",
+    "phone": "704-922-3522",
+    "website": "https://www.kintegra.org/locations/kintegra-at-costner-elementary/",
+    "latitude": 35.32757804,
+    "longitude": -81.22721334,
+    "types": "Health Care Centers (HRSA) - School Based"
+  },
+  {
+    "facility_name": "Kintegra at Holbrook Middle School",
+    "street1": "418 S Church St",
+    "city": "Lowell",
+    "phone": "704-836-9607",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.265495,
+    "longitude": -81.10582386,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "Kintegra at Love Memorial Elementary",
+    "street1": "1463 Love Memorial School Rd",
+    "city": "Lincolnton",
+    "phone": "704-735-5649",
+    "website": "https://www.kintegra.org/locations/kintegra-at-love-memorial-elementary/",
+    "latitude": 35.44931743,
+    "longitude": -81.2761629,
+    "types": "Health Care Centers (HRSA) - School Based"
+  },
+  {
+    "facility_name": "Kintegra at Pumpkin Center Primary",
+    "street1": "3970 King Wilkinson Rd",
+    "city": "Lincolnton",
+    "phone": "704-736-1394",
+    "website": "https://www.kintegra.org",
+    "latitude": 35.51754943,
+    "longitude": -81.13618998,
+    "types": "Health Care Centers"
+  },
+  {
+    "facility_name": "BrightView Salisbury Addiction Treatment Center",
+    "street1": "1930 Jake Alexander Blvd W Suite 1000",
+    "city": "Salisbury",
+    "phone": "888-501-9865",
+    "website": "https://www.brightviewhealth.com/locations/salisbury-addiction-treatment-center/",
+    "latitude": 35.691835,
+    "longitude": -80.511527,
+    "types": "Substance Use Treatment, Opioid Treatment Programs, Medication Assisted Treatment (MAT), etc"
+  },
+  {
+    "facility_name": "Daymark Recovery Services",
+    "street1": "2129 Statesville Boulevard",
+    "city": "Salisbury",
+    "phone": "704-633-3616",
+    "website": "https://www.daymarkrecovery.org",
+    "latitude": 35.693257,
+    "longitude": -80.5185791,
+    "types": "Mental Health, Substance Use"
   }
 ]
